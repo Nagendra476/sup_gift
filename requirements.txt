@@ -1,17 +1,2 @@
-# Project Requirements (Node.js / React + Vite)
-# Note: This is a JavaScript web project, not a Python project.
-# Install packages using: npm install (reads from package.json).
-
-# Runtime & Tooling
-node>=18.0.0
-npm>=9.0.0
-
-# Production Dependencies
-react==18.3.1
-react-dom==18.3.1
-framer-motion==11.15.0
-lucide-react==0.469.0
-
-# Development Dependencies
-vite==6.0.5
-@vitejs/plugin-react==4.3.4
+# This is a React + Vite (JavaScript) project, not a Python/Django project.
+# All dependencies are managed in package.json and installed via: npm install
